@@ -1,0 +1,22 @@
+{
+  "name": "reyski-id-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reyski ID OIDC 最小示例：零依赖 Node 22，授权码 + PKCE S256、EdDSA/RS256 验签、登出、Backchannel Logout 与 Webhook 验签",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "reyski",
+    "reyski-id",
+    "oidc",
+    "openid-connect",
+    "pkce"
+  ],
+  "license": "MIT"
+}
